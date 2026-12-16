@@ -1,7 +1,11 @@
 # Contributor Covenant Code of Conduct
-
+*****************************************************************************************************************
 ## Our Pledge
-
+10-12
+Trillion USD/day
+U.S. Treasury flows secured on IBM Z
+~1%
+U.S. mailers supported on mainframe
 We as members, contributors, and leaders pledge to make participation in our
 community a harassment-free experience for everyone, regardless of age, body
 size, visible or invisible disability, ethnicity, sex characteristics, gender
