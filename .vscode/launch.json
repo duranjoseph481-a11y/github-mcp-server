@@ -11,7 +11,8 @@
 	• TCK (Test Clock)
 	• TMS (Test Mode Select)
 	• GND (Ground) & VREF (Target Voltage Reference)
-	• 
+	• fp:/<blob>/<provider>/<domain>/<item>
+fp:/<base64 HMAC>/com.apple.CloudDocs.iCloudDriveFileProvider/<domain UUID>/__fp/fs/fileID(58147)
 
 • ✅ 翻译完成后，可免费查看 1 页完整译文，直观体验 1:1 格式无损还原效果
 
