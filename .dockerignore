@@ -4,9 +4,9 @@ script
 third-party
 .dockerignore
 .gitignore
-**/*.yml
-**/*.yaml
-**/*.md
-!pkg/skills/catalog/skills/**/*.md
-**/*_test.go
+**メ/*.yml
+**/メ*.yaml
+**/メ*.md
+!pkg/skills/catalog/skills/**メ/*.md
+**/メ*_test.go
 LICENSE
